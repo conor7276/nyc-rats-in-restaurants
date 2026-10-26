@@ -1,0 +1,28 @@
+name,county,city,postcode,suburb,address,lon,lat,inspection_type,inspection_date,result,neighborhood,type
+Leland,Kings County,New York,11238,Brooklyn,755 Dean Street,-73.965194,40.67972,Treatments,2026-10-19,Bait applied,Prospect Heights,American
+San Matteo Pizzeria e Cucina,New York County,New York,10028,Manhattan,1559 2nd Avenue,-73.954333,40.774651,Treatments,2026-10-19,Bait applied,Upper East Side-Yorkville,Italian
+Petit Boucherie,New York County,New York,10014,Manhattan,14 Christopher Street,-74.000437,40.733878,Compliance,2026-10-19,Failed for Other Reason,West Village,Sandwich
+Hassy Juice Bar,New York County,New York,10035,Manhattan,2265 1st Avenue,-73.935409,40.79632,Compliance,2026-10-19,Failed for Rat Activity,East Harlem (North),Juice
+Sapoara,New York County,New York,10035,Manhattan,2262 1st Avenue,-73.935049,40.796184,Compliance,2026-10-19,Failed for Rat Activity,East Harlem (North),Latin_American
+El Nuevo Caribeno,New York County,New York,10029,Manhattan,1675 Lexington Avenue,-73.946571,40.791617,Treatments,2026-10-20,Bait applied,East Harlem (South),Caribbean
+Sushi of Gari,New York County,New York,10075,Manhattan,402 East 78th Street,-73.95278,40.771345,Stoppage,2026-10-20,Stoppage done,Upper East Side-Lenox Hill-Roosevelt Island,Sushi
+Vinateria,New York County,New York,10026,Manhattan,2211 Frederick Douglass Boulevard,-73.954055,40.806538,Stoppage,2026-10-20,Stoppage done,Harlem (South),Italian;Spanish
+Sweetgreen,New York County,New York,10025,Manhattan,2460 Broadway,-73.973767,40.791455,Treatments,2026-10-20,Bait applied,Upper West Side (Central),Salad
+Cafe Massawa,New York County,New York,10027,Manhattan,3153 Broadway,-73.959455,40.814581,Compliance,2026-10-20,Failed for Rat Activity,Morningside Heights,Ethiopian;East_African
+Healthy Frenchy,New York County,New York,10029,Manhattan,127 East 102nd Street,-73.948416,40.789909,Initial,2026-10-20,Failed for Rat Activity,East Harlem (South),Juice;Smoothie
+Bawarchi Indian Cuisine,New York County,New York,10029,Manhattan,1546 Madison Avenue,-73.950319,40.792756,Initial,2026-10-20,Failed for Other Reason,East Harlem (South),N/A
+JuicCToo,New York County,New York,10129,Manhattan,1546 Madison Avenue,-73.950301,40.792777,Initial,2026-10-20,Failed for Other Reason,East Harlem (South),Juice
+Keki Modern Cakes,New York County,New York,10013,Manhattan,79 Mott Street,-73.998091,40.716486,Compliance,2026-10-21,Failed for Rat Activity,Chinatown-Two Bridges,N/A
+Xi'an Famous Foods,New York County,New York,10075,Manhattan,328 East 78th Street,-73.95447,40.772072,Initial,2026-10-21,Failed for Rat Activity,Upper East Side-Lenox Hill-Roosevelt Island,Chinese
+Grand Army,Kings County,New York,11217,Brooklyn,336 State Street,-73.986535,40.688268,Stoppage,2026-10-21,Stoppage done,Downtown Brooklyn-DUMBO-Boerum Hill,Seafood;Charcuterie
+DuMont burger,Kings County,New York,11249,Brooklyn,314 Bedford Avenue,-73.962007,40.713621,Compliance,2026-10-21,Failed for Rat Activity and Other Reason,Williamsburg,N/A
+C'mon Everybody,Kings County,New York,11216,Brooklyn,325 Franklin Avenue,-73.956926,40.688279,Initial,2026-10-21,Failed for Rat Activity,Bedford-Stuyvesant (West),N/A
+Taco Bell,New York County,New York,10029,Manhattan,1884 3rd Avenue,-73.945717,40.79044,Treatments,2026-10-22,Bait applied,East Harlem (South),Tex-Mex
+Fresh&Co,New York County,New York,10022,Manhattan,875 3rd Avenue,-73.969332,40.757346,Initial,2026-10-22,Failed for Rat Activity,East Midtown-Turtle Bay,N/A
+Tudor City Steakhouse,New York County,New York,10017,Manhattan,45 Tudor City Place,-73.970191,40.749211,Compliance,2026-10-22,Failed for Rat Activity,Murray Hill-Kips Bay,Steak_House
+Sushi & Co,New York County,New York,10018,Manhattan,980 6th Avenue,-73.986539,40.751139,Initial,2026-10-22,Failed for Rat Activity and Other Reason,Midtown-Times Square,Sushi
+Sanmiwago,New York County,New York,10018,Manhattan,980 6th Avenue,-73.986514,40.751171,Initial,2026-10-22,Failed for Rat Activity and Other Reason,Midtown-Times Square,Taiwanese
+Roma Pizza,New York County,New York,10018,Manhattan,980 6th Avenue,-73.986491,40.751203,Initial,2026-10-22,Failed for Rat Activity and Other Reason,Midtown-Times Square,Pizza
+Polash Indian,New York County,New York,10035,Manhattan,2321 1st Avenue,-73.934299,40.797841,Compliance,2026-10-22,Failed for Other Reason,East Harlem (North),Indian
+Dunkin',Bronx County,New York,10458,The Bronx,609 East Fordham Road,-73.884732,40.858671,Initial,2026-10-22,Failed for Rat Activity,Belmont,Donut;Coffee_Shop
+Tick Tock Diner,New York County,New York,10001,Manhattan,481 8th Avenue,-73.99355,40.752444,Compliance,2026-10-22,Failed for Rat Activity,Chelsea-Hudson Yards,Diner
