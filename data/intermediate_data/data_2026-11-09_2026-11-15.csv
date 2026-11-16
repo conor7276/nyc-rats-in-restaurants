@@ -1,0 +1,28 @@
+name,county,city,postcode,suburb,address,lon,lat,inspection_type,inspection_date,result,neighborhood,type
+Leland,Kings County,New York,11238,Brooklyn,755 Dean Street,-73.965194,40.67972,Treatments,2026-11-09,Bait applied,Prospect Heights,American
+Fresh&Co,New York County,New York,10022,Manhattan,875 3rd Avenue,-73.969332,40.757346,Treatments,2026-11-09,Bait applied,East Midtown-Turtle Bay,N/A
+All’Antico Vinaio,New York County,New York,10178,Manhattan,125 Park Avenue,-73.978168,40.751864,Initial,2026-11-09,Failed for Other Reason,Murray Hill-Kips Bay,Italian;Sandwich
+Unique Omakase,New York County,New York,10009,Manhattan,120 1st Avenue,-73.985465,40.72707,Initial,2026-11-09,Failed for Rat Activity,East Village,Sushi
+Hen House NYC,New York County,New York,10009,Manhattan,120 1st Avenue,-73.985502,40.72702,Initial,2026-11-09,Failed for Rat Activity,East Village,Middle_Eastern;Chicken
+Celestine,Kings County,New York,11201,Brooklyn,1 John Street,-73.988023,40.704613,Compliance,2026-11-09,Failed for Rat Activity,Downtown Brooklyn-DUMBO-Boerum Hill,N/A
+Los 3 Charros,New York County,New York,10026,Manhattan,57 Malcolm X Boulevard,-73.9514,40.80011,Treatments,2026-11-09,Bait applied,Harlem (South),Mexican
+Sushi Lab,New York County,New York,10003,Manhattan,320 East 11th Street,-73.985283,40.7298,Compliance,2026-11-09,Failed for Rat Activity,East Village,Sushi
+Dragon One,New York County,New York,10026,Manhattan,2076 Frederick Douglass Boulevard,-73.956844,40.802077,Initial,2026-11-09,Failed for Rat Activity,Harlem (South),Chinese
+67 Orange Street,New York County,New York,10026,Manhattan,2082 Frederick Douglass Boulevard,-73.956711,40.802242,Treatments,2026-11-09,Bait applied,Harlem (South),N/A
+Atomic Wings,New York County,New York,10026,Manhattan,2090 Frederick Douglass Boulevard,-73.956529,40.802511,Treatments,2026-11-09,Bait applied,Harlem (South),Wings
+Tacobee's,Kings County,New York,11216,Brooklyn,711 Nostrand Avenue,-73.95006,40.672936,Treatments,2026-11-09,Bait applied,Crown Heights (North),Tex-Mex
+The Spotted Owl,New York County,New York,10009,Manhattan,211 Avenue A,-73.980935,40.729879,Treatments,2026-11-09,Bait applied,East Village,N/A
+Drop-Off Service,New York County,New York,10009,Manhattan,211 Avenue A,-73.980875,40.729957,Treatments,2026-11-09,Bait applied,East Village,N/A
+The Last Resort,New York County,New York,10009,Manhattan,432 East 13th Street,-73.981872,40.730028,Treatments,2026-11-09,Bait applied,East Village,N/A
+Lechonera Pollo Sabroso Del Valle,Bronx County,New York,10460,The Bronx,920 East 174th Street,-73.887545,40.837173,Initial,2026-11-10,Failed for Rat Activity and Other Reason,Crotona Park East,N/A
+Tom's Restaurant,New York County,New York,10025,Manhattan,2880 Broadway,-73.965416,40.805451,Compliance,2026-11-10,Failed for Rat Activity,Morningside Heights,Diner
+Fat Choy,New York County,New York,10002,Manhattan,250 Broome Street,-73.989762,40.718093,Compliance,2026-11-10,Failed for Rat Activity and Other Reason,Lower East Side,Asian
+Chang Yu Restaurant,Kings County,New York,11237,Brooklyn,334 Central Avenue,-73.920383,40.6952,Compliance,2026-11-10,Failed for Rat Activity,Bushwick (East),Chinese
+F&M Cafe & Restaurant,Kings County,New York,11231,Brooklyn,383 Van Brunt Street,-74.014152,40.6761,Initial,2026-11-10,Failed for Rat Activity and Other Reason,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Sandwich
+Cantina Taqueria,New York County,New York,10026,Manhattan,2099 Frederick Douglass Boulevard,-73.956821,40.802745,Initial,2026-11-10,Failed for Rat Activity,Harlem (South),N/A
+Subway,New York County,New York,10019,Manhattan,600 West 52nd Street,-73.993974,40.767103,Initial,2026-11-10,Failed for Rat Activity,Hell's Kitchen,Sandwich
+Popeyes,Kings County,New York,11206,Brooklyn,1128 Myrtle Avenue,-73.935463,40.696837,Initial,2026-11-11,Failed for Other Reason,Bedford-Stuyvesant (East),Chicken
+Lian Jiang,New York County,New York,10002,Manhattan,88 Division Street,-73.993811,40.714369,Treatments,2026-11-12,Bait applied,Chinatown-Two Bridges,Chinese
+Tria Diner,New York County,New York,10038,Manhattan,23 Chatham Square,-73.997998,40.713253,Compliance,2026-11-12,Failed for Rat Activity and Other Reason,Chinatown-Two Bridges,Diner;Bakery
+Yang No. 1,Kings County,New York,11217,Brooklyn,109 South Portland Avenue,-73.974232,40.685978,Initial,2026-11-12,Failed for Rat Activity,Fort Greene,Asian
+Dunkin',New York County,New York,10002,Manhattan,201 Madison Street,-73.989782,40.712793,Initial,2026-11-12,Failed for Rat Activity and Other Reason,Chinatown-Two Bridges,Donut;Coffee_Shop
