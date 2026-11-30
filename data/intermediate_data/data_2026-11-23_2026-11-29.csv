@@ -1,0 +1,24 @@
+name,county,city,postcode,suburb,address,lon,lat,inspection_type,inspection_date,result,neighborhood,type
+Chelsea Craft Brewing Company,Bronx County,New York,10457,The Bronx,463 East 173rd Street,-73.901528,40.841904,Initial,2026-11-23,Failed for Other Reason,Claremont Village-Claremont (East),N/A
+Fresh&Co,New York County,New York,10022,Manhattan,875 3rd Avenue,-73.969332,40.757346,Treatments,2026-11-23,Bait applied,East Midtown-Turtle Bay,N/A
+International Wings Factory,New York County,New York,10128,Manhattan,1762 1st Avenue,-73.94668,40.780257,Treatments,2026-11-23,Bait applied,Upper East Side-Yorkville,Chicken
+Empire Corner 2,New York County,New York,10029,Manhattan,1415 5th Avenue,-73.946391,40.800437,Compliance,2026-11-23,Failed for Rat Activity,East Harlem (North),Chinese
+Tudor City Steakhouse,New York County,New York,10017,Manhattan,45 Tudor City Place,-73.970191,40.749211,Treatments,2026-11-23,Bait applied,Murray Hill-Kips Bay,Steak_House
+The Smith,New York County,New York,10003,Manhattan,55 3rd Avenue,-73.988634,40.730983,Treatments,2026-11-23,Bait applied,East Village,American
+The Dolar Shop,New York County,New York,10003,Manhattan,55 3rd Avenue,-73.988545,40.731105,Treatments,2026-11-23,Bait applied,East Village,Chinese
+Ruby’s,New York County,New York,10003,Manhattan,55 3rd Avenue,-73.988369,40.731079,Treatments,2026-11-23,Bait applied,East Village,Australian
+Asian 83,New York County,New York,10028,Manhattan,1605 2nd Avenue,-73.953169,40.776203,Initial,2026-11-23,Failed for Rat Activity and Other Reason,Upper East Side-Yorkville,Chinese
+Joju,New York County,New York,10028,Manhattan,1603 2nd Avenue,-73.953223,40.77614,Initial,2026-11-23,Failed for Rat Activity and Other Reason,Upper East Side-Yorkville,Vietnamese
+7th Street Burger,New York County,New York,10028,Manhattan,1603 2nd Avenue,-73.953198,40.776176,Initial,2026-11-23,Failed for Rat Activity and Other Reason,Upper East Side-Yorkville,Burger
+Kailash Parbat,New York County,New York,10016,Manhattan,99 Lexington Avenue,-73.982695,40.742066,Treatments,2026-11-23,Bait applied,Gramercy,Indian
+The Spotted Owl,New York County,New York,10009,Manhattan,211 Avenue A,-73.980935,40.729879,Treatments,2026-11-23,Bait applied,East Village,N/A
+Drop-Off Service,New York County,New York,10009,Manhattan,211 Avenue A,-73.980875,40.729957,Treatments,2026-11-23,Bait applied,East Village,N/A
+Wonder,New York County,New York,10023,Manhattan,2030 Broadway,-73.981816,40.776606,Compliance,2026-11-23,Failed for Other Reason,Upper West Side-Lincoln Square,N/A
+cloudM Rooftop-Bar,New York County,New York,10002,Manhattan,189 Bowery,-73.993476,40.720698,Compliance,2026-11-24,Failed for Rat Activity,Lower East Side,N/A
+San Carlo Osteria Piemonte,New York County,New York,10012,Manhattan,90 Thompson Street,-74.002219,40.725149,Initial,2026-11-24,Failed for Rat Activity,SoHo-Little Italy-Hudson Square,Italian
+Papa John's,Kings County,New York,11208,Brooklyn,3234 Fulton Street,-73.875802,40.682504,Compliance,2026-11-24,Failed for Other Reason,Cypress Hills,Pizza
+Ottava,Kings County,New York,11215,Brooklyn,1123 8th Avenue,-73.980526,40.663955,Compliance,2026-11-24,Failed for Rat Activity,Park Slope,Italian;Pizza
+Plue,New York County,New York,10029,Manhattan,1575 Lexington Avenue,-73.948548,40.788919,Compliance,2026-11-24,Failed for Rat Activity,East Harlem (South),Thai
+Healthy Frenchy,New York County,New York,10029,Manhattan,127 East 102nd Street,-73.948416,40.789909,Compliance,2026-11-24,Failed for Rat Activity,East Harlem (South),Juice;Smoothie
+Italian Village Pizzeria & Restaurant,New York County,New York,10162,Manhattan,1494 1st Avenue,-73.95311,40.771487,Initial,2026-11-24,Failed for Rat Activity and Other Reason,Upper East Side-Lenox Hill-Roosevelt Island,Pizza
+Papa John's,New York County,New York,10029,Manhattan,2119 1st Avenue,-73.938907,40.79152,Stoppage,2026-11-25,Stoppage done,East Harlem (South),Pizza
